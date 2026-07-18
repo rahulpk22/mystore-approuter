@@ -1,9 +1,7 @@
 import { Product } from "@/app/types/product";
 
 export const products: Product[] = [
-
-
-    {
+  {
     id: 1,
     title: "Premium Wireless Headphones",
     price: 4999,
@@ -103,7 +101,7 @@ export const products: Product[] = [
     rating: 4.7,
     reviews: 146,
   },
-    {
+  {
     id: 11,
     title: "Classic Leather Wallet",
     price: 999,
@@ -169,7 +167,8 @@ export const products: Product[] = [
     price: 7499,
     category: "Furniture",
     image: "/images/chair.jpg",
-    description: "Ergonomic office chair with adjustable height and lumbar support.",
+    description:
+      "Ergonomic office chair with adjustable height and lumbar support.",
     rating: 4.8,
     reviews: 140,
   },
@@ -204,13 +203,14 @@ export const products: Product[] = [
     reviews: 210,
   },
 
-    {
+  {
     id: 21,
     title: "Gaming Headset",
     price: 3299,
     category: "Gaming",
     image: "/images/gaming-headset.jpg",
-    description: "Surround sound gaming headset with noise-cancelling microphone.",
+    description:
+      "Surround sound gaming headset with noise-cancelling microphone.",
     rating: 4.8,
     reviews: 185,
   },
@@ -304,7 +304,7 @@ export const products: Product[] = [
     rating: 4.6,
     reviews: 117,
   },
-    {
+  {
     id: 31,
     title: "Smart Fitness Watch",
     price: 3499,
@@ -314,7 +314,7 @@ export const products: Product[] = [
     rating: 4.7,
     reviews: 98,
   },
-    {
+  {
     id: 32,
     title: "Smart Fitness Watch",
     price: 3499,
@@ -324,5 +324,4 @@ export const products: Product[] = [
     rating: 4.7,
     reviews: 98,
   },
-
 ];

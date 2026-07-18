@@ -5,7 +5,7 @@ const offers = [
     id: 1,
     title: "Free Shipping",
     description: "Get free shipping on orders above $50",
-    image: "/images/shipping.jpg",
+    image: "/images/Free Shipping.jpg",
   },
 
   {

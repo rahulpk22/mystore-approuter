@@ -29,8 +29,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
         items-center
       "
       >
-        {/* Product Image */}
-
         <div
           className="
           bg-gray-100
@@ -53,11 +51,7 @@ export default async function ProductDetails({ params }: ProductPageProps) {
           />
         </div>
 
-        {/* Product Details */}
-
         <div>
-          {/* Category */}
-
           <p
             className="
             text-sm
@@ -69,8 +63,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
             {product.category}
           </p>
 
-          {/* Title */}
-
           <h1
             className="
             text-4xl
@@ -80,8 +72,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
           >
             {product.title}
           </h1>
-
-          {/* Rating */}
 
           <div
             className="
@@ -106,8 +96,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
             <span className="text-gray-500">{product.reviews} Reviews</span>
           </div>
 
-          {/* Price */}
-
           <p
             className="
             text-3xl
@@ -119,8 +107,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
             ₹{product.price}
           </p>
 
-          {/* Description */}
-
           <p
             className="
             text-gray-700
@@ -130,8 +116,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
           >
             {product.description}
           </p>
-
-          {/* Features */}
 
           <div
             className="
@@ -145,8 +129,6 @@ export default async function ProductDetails({ params }: ProductPageProps) {
 
             <p>✅ Secure Payment</p>
           </div>
-
-          {/* Add Cart Button */}
 
           <div className="mt-8">
             <AddToCartButton product={product} />

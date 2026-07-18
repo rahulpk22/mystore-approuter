@@ -14,13 +14,11 @@ export default function Navbar() {
 
   const [search, setSearch] = useState("");
 
-  // Cart Count
   const cartCount = cartItems.reduce(
     (total, item) => total + (item.quantity ?? 1),
     0,
   );
 
-  // Live Search with 500ms debounce
   useEffect(() => {
     const timer = setTimeout(() => {
       if (search.trim() !== "") {
@@ -47,12 +45,10 @@ export default function Navbar() {
   return (
     <nav className="bg-linear-to-r from-gray-300 via-yellow-500 to-amber-400 shadow sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center gap-6">
-        {/* Logo */}
         <Link href="/" className="text-3xl font-bold text-stone-800">
           MyStore
         </Link>
 
-        {/* Search */}
         <div className="flex-1">
           <input
             type="text"
@@ -63,7 +59,6 @@ export default function Navbar() {
           />
         </div>
 
-        {/* Navigation */}
         <div className="flex items-center gap-6 fond-bold">
           {navLink("/", "Home")}
           {navLink("/products", "Products")}

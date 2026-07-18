@@ -4,16 +4,12 @@ import Image from "next/image";
 import { useCart } from "@/app/context/CartContext";
 
 export default function CartPage() {
-  const {
-    cartItems,
-    removeFromCart,
-    increaseQuantity,
-    decreaseQuantity,
-  } = useCart();
+  const { cartItems, removeFromCart, increaseQuantity, decreaseQuantity } =
+    useCart();
 
   const totalPrice = cartItems.reduce(
     (total, item) => total + item.price * (item.quantity ?? 1),
-    0
+    0,
   );
 
   return (
@@ -29,7 +25,6 @@ export default function CartPage() {
               key={product.id}
               className="flex items-center gap-6 border rounded-lg p-5 mb-5 shadow"
             >
-              {/* Product Image */}
               <div>
                 <Image
                   src={product.image}
@@ -40,7 +35,6 @@ export default function CartPage() {
                 />
               </div>
 
-              {/* Product Details */}
               <div className="flex-1">
                 <h2 className="text-lg font-bold">{product.title}</h2>
 
@@ -48,7 +42,6 @@ export default function CartPage() {
                   ${product.price}
                 </p>
 
-                {/* Quantity Controls */}
                 <div className="flex items-center gap-3 mt-4">
                   <button
                     onClick={() => decreaseQuantity(product.id)}
@@ -57,9 +50,7 @@ export default function CartPage() {
                     -
                   </button>
 
-                  <span className="text-lg font-bold">
-                    {product.quantity}
-                  </span>
+                  <span className="text-lg font-bold">{product.quantity}</span>
 
                   <button
                     onClick={() => increaseQuantity(product.id)}
@@ -69,7 +60,6 @@ export default function CartPage() {
                   </button>
                 </div>
 
-                {/* Remove Button */}
                 <button
                   onClick={() => removeFromCart(product.id)}
                   className="mt-4 bg-black text-white px-4 py-2 rounded hover:bg-yellow-600"
@@ -78,17 +68,14 @@ export default function CartPage() {
                 </button>
               </div>
 
-              {/* Item Total */}
               <div className="text-right">
                 <p className="font-semibold text-lg">
-                  $
-                  {(product.price * (product.quantity ?? 1)).toFixed(2)}
+                  ${(product.price * (product.quantity ?? 1)).toFixed(2)}
                 </p>
               </div>
             </div>
           ))}
 
-          {/* Cart Total */}
           <div className="mt-8 border-t pt-6 text-right">
             <h2 className="text-3xl font-bold">
               Total: ${totalPrice.toFixed(2)}

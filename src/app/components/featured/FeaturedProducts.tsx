@@ -3,7 +3,7 @@ import ProductCard from "../productcard/ProductCard";
 const featuredProducts = [
   {
     id: 1,
-    title: "Premium Wireless Headphones",
+    title: " Wireless Headphones",
     price: 4999,
     description: "High quality wireless headphones with noise cancellation.",
     category: "Electronics",

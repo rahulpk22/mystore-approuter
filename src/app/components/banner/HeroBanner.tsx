@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 export default function HeroBanner() {
@@ -18,8 +17,6 @@ export default function HeroBanner() {
         backgroundImage: "url('/images/hero.jpg')",
       }}
     >
-      {/* Overlay */}
-
       <div
         className="
       absolute
@@ -27,8 +24,6 @@ export default function HeroBanner() {
       bg-black/50
       "
       ></div>
-
-      {/* Content */}
 
       <div
         className="
@@ -39,8 +34,6 @@ export default function HeroBanner() {
       text-white
       "
       >
-      
-
         <h1
           className="
         text-5xl
