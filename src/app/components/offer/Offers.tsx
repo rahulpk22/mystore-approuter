@@ -27,15 +27,11 @@ export default function Offers() {
   return (
     <section className="py-14 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6">
-        {/* Heading */}
-
         <div className="flex justify-between items-center mb-8">
           <h2 className="text-3xl font-bold text-mist-600">Special Offers</h2>
 
           <button className="text-yellow-600 font-semibold">View All</button>
         </div>
-
-        {/* Offer Cards */}
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {offers.map((offer) => (
@@ -51,8 +47,6 @@ export default function Offers() {
                 duration-300
               "
             >
-              {/* Offer Image */}
-
               <div className="relative h-48 w-full">
                 <Image
                   src={offer.image}
@@ -63,8 +57,6 @@ export default function Offers() {
                   "
                 />
               </div>
-
-              {/* Content */}
 
               <div className="p-6">
                 <h3
